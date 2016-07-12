@@ -1,0 +1,7 @@
+<strong>What things are important ? </strong>
+*    complete and clear javadoc
+*    clean code
+*    pull the branch and check if the tests are passing(make all tests pass)
+*    check if logger is used in a valid way( to not forget using logs )
+
+

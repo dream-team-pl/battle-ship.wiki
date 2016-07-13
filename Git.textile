@@ -8,3 +8,5 @@
 2. Push it to the repository.
 3. Ask someone to review your code and create a pull request.
 4. Check if he review and care about your pull request
+
+Everyday refresh your local repository(git pull origin master)

@@ -1,2 +1,2 @@
-Welcome to the battle-ship wiki!
+# Welcome to the battle-ship wiki!
 Feel free to edit ;) 

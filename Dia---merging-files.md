@@ -1,0 +1,1 @@
+In order to merge some dia sketches, you have to run these sketches in one working area. Every dia application have own memory to store cut or copied files. 

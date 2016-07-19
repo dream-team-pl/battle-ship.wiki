@@ -7,7 +7,8 @@ Is a file that maps the url to the actual path of html files.
 It is better to use it in both server and view to map the urls to the files. It makes creating the Demo easier, if you know what i mean :8ball: 
 
 the class dreamteam.battleship.service.navigator.HtmlNavigator is responsible to map the files. 
-<servlet>
+
+    <servlet>
         <servlet-name>html-navigator</servlet-name>
         <servlet-class>dreamteam.battleship.service.navigator.HtmlNavigator</servlet-class>
         <init-param>

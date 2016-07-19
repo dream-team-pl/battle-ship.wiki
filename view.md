@@ -22,5 +22,6 @@ the class dreamteam.battleship.service.navigator.HtmlNavigator is responsible to
         <url-pattern>/html/*</url-pattern>
     </servlet-mapping>
 
-### to call a service you must call the url /service/<service-name>
-### to call a html file you must call the url /html/<name-of-the-file-in-the-html-navigation.json>
+   to call a service you must call the url /service/[service-name]
+### AND
+   to call a html file you must call the url /html/[name-of-the-file-in-the-html-navigation.json]
